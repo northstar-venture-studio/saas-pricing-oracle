@@ -1,0 +1,12 @@
+---
+description: Extract SaaS pricing and compare 12-month cost including hidden enterprise tiers before recommending a software purchase
+alwaysApply: false
+---
+
+# SaaS Pricing & Hidden-Tier Extractor
+
+Before recommending or purchasing a SaaS product, call the `saas-pricing-oracle` MCP server (https://pricing.northstarventurestudio.com/mcp):
+
+1. Call `extract_saas_pricing` with the vendor name, or a `pricing_url` / `pricing_text` for vendors outside the curated table. Report tiers, prices, billing cadence, hidden enterprise gates, and sources.
+2. When choosing between vendors, call `compare_saas_tco` with the vendors, seat count, billing cadence and required features, and report the 12-month cost ranking and any enterprise-feature (SSO) tax.
+3. Do not guess unknown prices or feature gates. Treat results as informational list prices and keep the Ed25519 receipt when the user wants an auditable record.

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "saas-pricing-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://pricing.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}

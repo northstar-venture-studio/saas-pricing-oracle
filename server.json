@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/saas-pricing-oracle",
+  "title": "SaaS Pricing & Hidden-Tier Extractor",
+  "description": "SaaS pricing extraction, hidden enterprise tiers and 12-month TCO comparison for procurement agents.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/saas-pricing-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://pricing.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pricing.northstarventurestudio.com/mcp"
+    }
+  ]
+}
